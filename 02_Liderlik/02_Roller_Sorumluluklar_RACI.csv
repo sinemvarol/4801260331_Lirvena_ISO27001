@@ -1,0 +1,22 @@
+﻿Faaliyet;Ust_Yonetim;BGYS_Yoneticisi;Risk_Sahibi;Varlik_Sahibi;BT;IK;Hukuk_KVKK;Ic_Tetkikci;Aciklama
+BGYS kapsam onayı;A;R;C;C;C;I;C;I;Üst yönetim = Genel Müdür. BT = BT Sistem Sorumlusu ile Barındırma ve Operasyon Müdürü. R=Yapar A=Hesap verir C=Danışılır I=Bilgilendirilir
+Bilgi güvenliği politikası onayı;A;R;I;I;I;I;C;I;Yılda bir veya yönetimin gözden geçirmesi kararıyla güncellenir
+Risk metodolojisi onayı;A;R;C;I;I;I;C;I;Kabul eşikleri ve yetkileri Genel Müdür onaylar
+Varlık envanterinin güncellenmesi;I;A;C;R;C;I;I;I;Varlık sahipleri kendi varlıklarını üç ayda bir doğrular
+Risk değerlendirmesi;I;A;R;R;C;C;C;I;BGYS Yöneticisi atölyeleri kolaylaştırır, puanlamayı risk sahibi yapar
+Risk işleme planı onayı;A;R;R;C;C;I;I;I;Kaynak gerektiren planlar Genel Müdür onayına gider
+Düşük artık risk kabulü (1-4);I;I;A/R;C;I;I;I;I;MET-001 kabul yetkisi
+Orta artık risk kabulü (5-9);I;A/R;R;C;I;I;I;I;MET-001 kabul yetkisi
+Yüksek artık risk kabulü (10-16, istisnai ve süreli);A/R;R;R;C;I;I;C;I;En çok 6 ay, telafi edici kontrol zorunlu
+Kritik riskler (17-25);A;R;R;C;C;I;C;I;Kabul edilemez, işleme zorunlu, Yönetim Kurulu bilgilendirilir
+Uygulanabilirlik Bildirgesi onayı;A;R;C;I;C;I;C;I;Her risk değerlendirmesi sonrası gözden geçirilir
+Erişim haklarının üç aylık gözden geçirilmesi;I;A;C;R;R;C;I;I;Varlık sahibi hakları onaylar, BT uygular
+İşe giriş ve ayrılışta hesap yönetimi;I;C;I;C;R;A;I;I;WFL-002 ile son iş günü hesaplar kapatılır
+Bilgi güvenliği olayına müdahale;I;A;C;R;R;I;C;I;Kişisel veri ihlalinde Hukuk ve KVKK Sorumlusu müşteri bildirimine katılır
+Müşteri ve otorite bildirimleri;A;R;I;I;C;I;R;I;Müşteriye 24 saat, Siber Güvenlik Başkanlığına gecikmesiz
+Tedarikçi güvenlik değerlendirmesi;I;C;C;R;C;A;C;I;İK ve İdari İşler Müdürü satın almadan da sorumludur
+Farkındalık eğitimi;I;R;I;I;C;A;I;I;Rol bazlı içerik BGYS Yöneticisi, katılım takibi İK
+İç tetkik;I;C;I;I;C;C;I;R/A;Kalite Yönetim Sorumlusu BGYS'de kontrol sahibi değildir, kendi alanını denetlemez
+Yönetimin gözden geçirmesi;R/A;R;C;I;C;I;C;C;Girdileri BGYS Yöneticisi hazırlar
+Düzeltici faaliyet;I;A;R;R;C;C;I;C;İç tetkikçi etkinlik kontrolünü doğrular
+Doküman kontrolü;I;A/R;I;C;I;I;I;I;KYS ile ortak altyapı kullanılır, BGYS belgelerinin kodlama, onay ve yayın sorumluluğu BGYS Yöneticisindedir. İç tetkikçinin bu süreçte görevi yoktur
