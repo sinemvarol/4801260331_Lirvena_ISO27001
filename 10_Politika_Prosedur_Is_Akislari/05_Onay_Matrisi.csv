@@ -1,0 +1,8 @@
+﻿Dokuman_Turu;Hazirlayan;Gozden_Geciren;Onaylayan;Yayinlayan;Asgari_Gozden_Gecirme;Not
+Bilgi güvenliği politikası (POL-001);BGYS Yöneticisi;Hukuk ve KVKK Sorumlusu;Genel Müdür;BGYS Yöneticisi;Yıllık;Yönetimin gözden geçirmesi kararıyla da güncellenir
+Konuya özgü politika (POL-002 ve sonrası);Konu sahibi;BGYS Yöneticisi;Genel Müdür;BGYS Yöneticisi;Yıllık;Hasta verisini etkileyen politikalarda Hukuk ve KVKK Sorumlusu da gözden geçirir
+Prosedür (PRC);Süreç sahibi;BGYS Yöneticisi;Genel Müdür;BGYS Yöneticisi;Yıllık;KYS ile ortak prosedürlerde Kalite Yönetim Sorumlusu da gözden geçirir
+İş akışı (WFL);Süreç sahibi;BGYS Yöneticisi;Süreç sahibinin bağlı olduğu müdür;BGYS Yöneticisi;Değişiklikte;Bağlı prosedürle aynı sürüm bağlantısı korunur
+Metodoloji (MET);BGYS Yöneticisi;Barındırma ve Operasyon Müdürü;Genel Müdür;BGYS Yöneticisi;Yıllık;Kabul eşikleri değişirse Yönetim Kurulu bilgilendirilir
+Kayıt (REG);Kayıt sahibi;BGYS Yöneticisi;Kayıt sahibi;Kayıt sahibi;Kayda göre;Risk kaydı ve SoA Genel Müdür onayına tabidir
+Kontrol test formu (KTF);Bilgi Güvenliği Uzmanı;Kontrol sahibi;BGYS Yöneticisi;BGYS Yöneticisi;Her testte;Kontrol sahibi BGYS Yöneticisi ise onaylayan Genel Müdürdür
