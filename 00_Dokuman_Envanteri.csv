@@ -1,0 +1,101 @@
+﻿Dokuman_ID;Ad;Dosya;Tur;Sahip;Gozden_Gecirme;Durum;ISO_Maddesi
+README;Proje tanıtımı, okuma sırası ve kurallar;00_OKU_BENI.md;Belge;Proje sorumlusu;Teslimde;Yayında;Teslim
+SUN-001;Proje sunumu (20-25 dakika);4801260331_Lirvena_ISO27001_Sunum.pptx;Sunum;Proje sorumlusu;Teslimde;Yayında;Sunum ve savunma
+DOC-001;Kuruluş profili;01_Kurulus_Baglami/01_Kurulus_Profili.md;Belge;BGYS Yöneticisi;Yıllık;Yayında (v1.0);4.1
+DOC-003;İç ve dış hususlar;01_Kurulus_Baglami/02_Ic_Dis_Hususlar.md;Belge;BGYS Yöneticisi;Yıllık ve önemli değişiklikte;Yayında (v1.1);4.1 ve Amd 1:2024
+REG-005;İlgili taraflar ve gereksinimler;01_Kurulus_Baglami/03_Ilgili_Taraflar_ve_Gereksinimler.csv;Kayıt;BGYS Yöneticisi;Yıllık;Yayında;4.2
+DOC-002;BGYS kapsamı;01_Kurulus_Baglami/04_BGYS_Kapsami.md;Belge;Genel Müdür;Yıllık ve değişiklikte;Yayında (v1.1);4.3
+DOC-004;BGYS süreçleri ve etkileşimleri;01_Kurulus_Baglami/05_Surecler_ve_Etkilesimler.md;Belge;BGYS Yöneticisi;Yıllık;Yayında (v1.0);4.4
+POL-001;Bilgi güvenliği politikası;02_Liderlik/01_Bilgi_Guvenligi_Politikasi.md;Politika;BGYS Yöneticisi;Yıllık;Yayında (v1.0);5.1 ve 5.2
+REG-006;Roller ve sorumluluklar (RACI);02_Liderlik/02_Roller_Sorumluluklar_RACI.csv;Kayıt;BGYS Yöneticisi;Yıllık;Yayında;5.3
+MET-001;Risk değerlendirme metodolojisi;03_Planlama/01_Risk_Degerlendirme_Metodolojisi.md;Metodoloji;BGYS Yöneticisi;Yıllık;Yayında (v1.0);6.1.2
+REG-007;Varlık envanteri;03_Planlama/02_Varlik_Envanteri.csv;Kayıt;BGYS Yöneticisi;Üç aylık;Yayında;6.1.2 ve A.5.9
+REG-001;Risk kaydı;03_Planlama/03_Risk_Kaydi.csv;Kayıt;BGYS Yöneticisi;Risk seviyesine göre 3, 6 veya 12 ay;Yayında;6.1.2 ve 8.2
+REG-008;Risk işleme planı;03_Planlama/04_Risk_Isleme_Plani.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;6.1.3 ve 8.3
+REG-002;Uygulanabilirlik Bildirgesi;03_Planlama/05_Uygulanabilirlik_Bildirgesi.csv;Kayıt;BGYS Yöneticisi;Risk değişikliğinde ve aylık durum güncellemesi;Yayında (v1.1);6.1.3
+REG-009;BGYS hedefleri;03_Planlama/06_BGYS_Hedefleri.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;6.2
+DOC-005;BGYS değişiklik planı (DEG-001);03_Planlama/07_Degisiklik_Plani.md;Belge;BGYS Yöneticisi;Değişiklik süresince;Yayında (v1.0);6.3
+DOC-006;Kaynak, yetkinlik ve farkındalık;04_Destek/01_Kaynak_Yetkinlik_Farkindalik.md;Belge;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.1);7.1, 7.2 ve 7.3
+REG-012;Eğitim kaydı;04_Destek/02_Egitim_Kaydi.csv;Kayıt;İK ve İdari İşler Müdürü;Her eğitimde;Yayında;7.2 ve A.6.3
+REG-013;İletişim planı;04_Destek/03_Iletisim_Plani.csv;Kayıt;BGYS Yöneticisi;Yıllık;Yayında;7.4
+PRC-005;Dokümante edilmiş bilgi prosedürü;04_Destek/04_Dokumante_Edilmis_Bilgi_Proseduru.md;Prosedür;BGYS Yöneticisi;Yıllık;Yayında (v1.1);7.5
+OPS-001;Operasyonel planlama ve kontrol;05_Isletim/01_Operasyonel_Planlama_ve_Kontrol.md;Belge;Barındırma ve Operasyon Müdürü;Yıllık;Yayında (v1.1);8.1
+REG-014;Risk değerlendirmesi gözden geçirme kaydı;05_Isletim/02_Risk_Degerlendirme_Gozden_Gecirme_Kaydi.csv;Kayıt;BGYS Yöneticisi;Her gözden geçirmede;Yayında;8.2
+PRC-004;Olay müdahale prosedürü;05_Isletim/03_Olay_Mudahale_Proseduru.md;Prosedür;BGYS Yöneticisi;Yıllık;Yayında (v1.0);A.5.24-A.5.28
+REG-011;Olay kaydı;05_Isletim/04_Olay_Kaydi.csv;Kayıt;BGYS Yöneticisi;Her olayda;Yayında;A.5.26 ve A.5.27
+PLN-001;İş sürekliliği ve felaket kurtarma planı;05_Isletim/05_Is_Surekliligi_ve_Felaket_Kurtarma.md;Plan;Barındırma ve Operasyon Müdürü;Yıllık ve tatbikat sonrası;Yayında (v2.0);A.5.29 ve A.5.30
+REG-010;Tedarikçi değerlendirme kaydı;05_Isletim/06_Tedarikci_Degerlendirme.csv;Kayıt;İK ve İdari İşler Müdürü;Yıllık;Yayında;A.5.19-A.5.22
+REG-015;İzleme ve ölçme planı (KPI);06_Performans_Degerlendirme/01_Izleme_Olcme_Plani.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;9.1
+REG-016;İç tetkik programı;06_Performans_Degerlendirme/02_Ic_Tetkik_Programi.csv;Kayıt;Kalite Yönetim Sorumlusu;Yıllık;Yayında;9.2
+AUD-001;İç tetkik planı ve raporu;06_Performans_Degerlendirme/03_Ic_Tetkik_Plani_ve_Raporu.md;Kayıt;Kalite Yönetim Sorumlusu;Her tetkikte;Yayında (v1.1);9.2
+MGT-001;Yönetimin gözden geçirmesi;06_Performans_Degerlendirme/04_Yonetimin_Gozden_Gecirmesi.md;Kayıt;Genel Müdür;Yıllık;Yayında (v1.0);9.3
+REG-017;Uygunsuzluk ve düzeltici faaliyet kaydı;07_Iyilestirme/01_Uygunsuzluk_ve_Duzeltici_Faaliyet.csv;Kayıt;BGYS Yöneticisi;Her kayıtta;Yayında;10.2
+REG-018;Sürekli iyileştirme kaydı;07_Iyilestirme/02_Surekli_Iyilestirme_Kaydi.csv;Kayıt;BGYS Yöneticisi;Üç aylık;Yayında;10.1
+DOC-007;Ek A kontrol uygulama ve kanıt rehberi;08_EkA_Kontrol_Kanitlari/00_Kontrol_Uygulama_Rehberi.md;Rehber;BGYS Yöneticisi;Yıllık;Şablon (dersten);Ek A
+REG-003;Kanıt indeksi;08_EkA_Kontrol_Kanitlari/01_Kanit_Indeksi.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;Ek A ve 9.1
+TPL-TST-001;Kontrol test formu şablonu;08_EkA_Kontrol_Kanitlari/02_Kontrol_Test_Formu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);Ek A ve 9.1
+DOC-011;Ayrıntılı kontrol uygulamaları ve test sonuçları özeti;08_EkA_Kontrol_Kanitlari/03_Ayrintili_Kontrol_Ozeti.md;Belge;BGYS Yöneticisi;Her test turunda;Yayında (v1.0);Ek A ve 9.1
+DOC-012;Diğer kanıt özetleri (KAN-004, 018-022, 024-030, 033);08_EkA_Kontrol_Kanitlari/99_Diger_Kanit_Ozetleri.md;Kanıt (sentetik);BGYS Yöneticisi;Aylık;Yayında;Ek A
+KUA-01;A.5.15 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.15_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;BT Sistem Sorumlusu;Yıllık;Yayında (v1.0);A.5.15
+KTF-01;A.5.15 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.15_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.5.15 ve 9.1
+KUA-02;A.5.19 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.19_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.0);A.5.19
+KTF-02;A.5.19 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.19_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.5.19 ve 9.1
+KUA-03;A.5.24 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.24_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;BGYS Yöneticisi;Yıllık;Yayında (v1.0);A.5.24
+KTF-03;A.5.24 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.24_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.5.24 ve 9.1
+KUA-04;A.5.34 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.34_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;Hukuk ve KVKK Sorumlusu;Yıllık;Yayında (v1.0);A.5.34
+KTF-04;A.5.34 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.34_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.5.34 ve 9.1
+KUA-05;A.6.3 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.3_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;BGYS Yöneticisi;Yıllık;Yayında (v1.0);A.6.3
+KTF-05;A.6.3 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.3_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.6.3 ve 9.1
+KUA-06;A.6.6 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.6_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.0);A.6.6
+KTF-06;A.6.6 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/A.6.6_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.6.6 ve 9.1
+KUA-07;A.7.2 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.2_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.0);A.7.2
+KTF-07;A.7.2 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.2_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.7.2 ve 9.1
+KUA-08;A.7.11 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.11_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;Barındırma ve Operasyon Müdürü;Yıllık;Yayında (v1.0);A.7.11
+KTF-08;A.7.11 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/A.7.11_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.7.11 ve 9.1
+KUA-09;A.8.2 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.2_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;BT Sistem Sorumlusu;Yıllık;Yayında (v1.0);A.8.2
+KTF-09;A.8.2 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.2_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.8.2 ve 9.1
+KUA-10;A.8.11 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.11_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;Kalite ve Test Lideri;Yıllık;Yayında (v1.0);A.8.11
+KTF-10;A.8.11 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.11_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.8.11 ve 9.1
+KUA-11;A.8.13 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.13_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;Barındırma ve Operasyon Müdürü;Yıllık;Yayında (v1.0);A.8.13
+KTF-11;A.8.13 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.13_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.8.13 ve 9.1
+KUA-12;A.8.28 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.28_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;Ürün Geliştirme Müdürü;Yıllık;Yayında (v1.0);A.8.28
+KTF-12;A.8.28 kontrol uygulama ve etkinlik testi;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/A.8.28_Test_Formu.md;Kontrol test formu;Bilgi Güvenliği Uzmanı;Yıllık veya takip testinde;Yayında (v1.0);A.8.28 ve 9.1
+KAN-001;Rol-yetki matrisi ve matris dışı yetki istisnaları;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-001_Rol_Yetki_Matrisi.csv;Kanıt (sentetik);BT Sistem Sorumlusu;Kanıt indeksine göre;Yayında;A.5.15
+KAN-002;Q4-2026 erişim hakları gözden geçirme tutanağı;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-002_Erisim_Gozden_Gecirme_Tutanagi.md;Kanıt (sentetik);BT Sistem Sorumlusu;Kanıt indeksine göre;Yayında;A.8.2, A.5.18, A.5.15
+KAN-003;Ayrıcalıklı hesap envanteri, PAM yapılandırma ve pilot oturum özeti;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-003_Ayricalikli_Hesap_Envanteri_ve_PAM_Ozeti.md;Kanıt (sentetik);BT Sistem Sorumlusu;Kanıt indeksine göre;Yayında;A.8.2, A.5.16, A.8.18
+KAN-005;Kritik tedarikçi güvenlik değerlendirme formları özeti;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-005_Tedarikci_Degerlendirme_Formlari_Ozeti.md;Kanıt (sentetik);İK ve İdari İşler Müdürü;Kanıt indeksine göre;Yayında;A.5.19, A.5.20, A.5.23, A.8.21
+KAN-006;Veri işleme sözleşmesi durum listesi;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-006_Veri_Isleme_Sozlesmesi_Durum_Listesi.csv;Kanıt (sentetik);Hukuk ve KVKK Sorumlusu;Kanıt indeksine göre;Yayında;A.5.34
+KAN-007;Kişisel veri işleme envanteri;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-007_Kisisel_Veri_Isleme_Envanteri.csv;Kanıt (sentetik);Hukuk ve KVKK Sorumlusu;Kanıt indeksine göre;Yayında;A.5.34
+KAN-008;Fidye yazılımı masa başı tatbikat tutanağı;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/KAN-008_Fidye_Yazilimi_Tatbikat_Tutanagi.md;Kanıt (sentetik);BGYS Yöneticisi;Kanıt indeksine göre;Yayında;A.5.24, A.5.26, A.5.29, A.5.30
+KAN-009;Eğitim katılım ve sınav sonuç kaydı;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-009_Egitim_Katilim_Kaydi.csv;Kanıt (sentetik);İK ve İdari İşler Müdürü;Kanıt indeksine göre;Yayında;A.6.3
+KAN-010;Oltalama simülasyonu sonuç raporu;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-010_Oltalama_Simulasyonu_Raporu.md;Kanıt (sentetik);BT Sistem Sorumlusu;Kanıt indeksine göre;Yayında;A.6.3, A.8.5
+KAN-011;Gizlilik taahhütnamesi imza takip listesi (test örneklemi);08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-011_Gizlilik_Taahhutnamesi_Takip_Listesi.csv;Kanıt (sentetik);İK ve İdari İşler Müdürü;Kanıt indeksine göre;Yayında;A.6.6
+KAN-012;Kartlı giriş, ziyaretçi, kapı alarmı, veri merkezi ziyareti ve anahtar kayıtları örneklemi;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-012_Giris_ve_Ziyaretci_Kaydi_Orneklemi.csv;Kanıt (sentetik);İK ve İdari İşler Müdürü;Kanıt indeksine göre;Yayında;A.7.2, A.7.1, A.7.3
+KAN-013;Veri merkezi enerji ve soğutma güvencesi özeti, kabin izleme ve SLA ek maddesi taslağı;08_EkA_Kontrol_Kanitlari/A7_Fiziksel_Kontroller/KAN-013_DC_Enerji_ve_Sogutma_Ozeti.md;Kanıt (sentetik);Barındırma ve Operasyon Müdürü;Kanıt indeksine göre;Yayında;A.7.11, A.7.5, A.7.1, A.7.4, A.5.20
+KAN-014;Maskeleme hattı çalıştırma kaydı ve test veri tabanı tarama sonucu;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-014_Maskeleme_ve_Test_Veri_Tabani_Taramasi.md;Kanıt (sentetik);Kalite ve Test Lideri;Kanıt indeksine göre;Yayında;A.8.11, A.8.33, A.8.31
+KAN-015;Aylık geri yükleme testi ve yedek izleme kayıtları;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-015_Geri_Yukleme_Testi_Kaydi.csv;Kanıt (sentetik);Barındırma ve Operasyon Müdürü;Kanıt indeksine göre;Yayında;A.8.13, A.8.14, A.5.30
+KAN-016;Değiştirilemez yedek tasarım ve devreye alma kaydı;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-016_Degistirilemez_Yedek_Tasarim_Kaydi.md;Kanıt (sentetik);Barındırma ve Operasyon Müdürü;Kanıt indeksine göre;Yayında;A.8.13
+KAN-017;SAST/SCA tarama özeti, korumalı dal kuralı ve birleştirme örneklemi;08_EkA_Kontrol_Kanitlari/A8_Teknolojik_Kontroller/KAN-017_SAST_ve_Kod_Inceleme_Orneklemi.md;Kanıt (sentetik);Ürün Geliştirme Müdürü;Kanıt indeksine göre;Yayında;A.8.28, A.8.4, A.5.21, A.5.32, A.5.3
+KAN-023;Kasım 2026 ayrılış kontrol listesi örneklemi;08_EkA_Kontrol_Kanitlari/A6_Insan_Kontrolleri/KAN-023_Ayrilis_Kontrol_Listesi_Orneklemi.csv;Kanıt (sentetik);İK ve İdari İşler Müdürü;Kanıt indeksine göre;Yayında;A.6.5, A.5.18, A.5.11
+KAN-031;RSK-018 risk kabul formu;08_EkA_Kontrol_Kanitlari/KAN-031_RSK-018_Risk_Kabul_Formu.md;Kanıt (sentetik);BT Sistem Sorumlusu;Kanıt indeksine göre;Yayında;Yok (risk kabulü)
+KAN-032;RSK-014 süreli risk kabul formu;08_EkA_Kontrol_Kanitlari/KAN-032_RSK-014_Sureli_Risk_Kabul_Formu.md;Kanıt (sentetik);Ürün Geliştirme Müdürü;Kanıt indeksine göre;Yayında;A.8.28, A.8.16
+DOC-008;Terimler ve kısaltmalar;09_Ekler/01_Terimler_ve_Kisaltmalar.md;Belge;BGYS Yöneticisi;Yıllık;Yayında (v1.0);7.5
+REG-019;Toplantı tutanağı;09_Ekler/02_Toplanti_Tutanagi.md;Kayıt;BGYS Yöneticisi;Her toplantıda;Yayında (v1.1);7.5
+REG-020;Değişiklik geçmişi;09_Ekler/03_Degisiklik_Gecmisi.csv;Kayıt;BGYS Yöneticisi;Her sürümde;Yayında;7.5.3
+DOC-009;Kaynakça;09_Ekler/04_Kaynakca.md;Belge;Proje sorumlusu;Teslimde;Yayında;Akademik dürüstlük
+DOC-010;Teslim kontrol listesi;09_Ekler/05_Teslim_Kontrol_Listesi.md;Kontrol listesi;Proje sorumlusu;Teslimde;Tamamlandı (16.12.2026);Teslim
+TOOL-001;Kimlik ve izlenebilirlik tutarlılık kontrolü;09_Ekler/06_Kimlik_Tutarlilik_Kontrolu.py;Araç;Kontrol ve kanıt sorumlusu;Her teslim öncesi;Yayında;7.5 ve 9.1
+POL-002;Erişim kontrolü politikası;10_Politika_Prosedur_Is_Akislari/POL-002_Erisim_Kontrolu_Politikasi.md;Politika;BT Sistem Sorumlusu;Yıllık;Yayında (v1.0);A.5.15-A.5.18
+POL-003;Kabul edilebilir kullanım ve bilgi aktarımı politikası;10_Politika_Prosedur_Is_Akislari/POL-003_Kabul_Edilebilir_Kullanim_Politikasi.md;Politika;BGYS Yöneticisi;Yıllık;Yayında (v1.0);A.5.10, A.5.14, A.6.7, A.7.7
+POL-004;Kişisel sağlık verilerinin korunması politikası;10_Politika_Prosedur_Is_Akislari/POL-004_Kisisel_Saglik_Verileri_Politikasi.md;Politika;Hukuk ve KVKK Sorumlusu;Yıllık;Yayında (v1.0);A.5.12 ve A.5.34
+PRC-001;Güvenli geliştirme ve değişiklik yönetimi prosedürü;10_Politika_Prosedur_Is_Akislari/PRC-001_Guvenli_Gelistirme_ve_Degisiklik_Proseduru.md;Prosedür;Ürün Geliştirme Müdürü;Yıllık;Yayında (v1.0);A.8.25-A.8.29 ve A.8.32
+PRC-002;Uzaktan destek erişim prosedürü;10_Politika_Prosedur_Is_Akislari/PRC-002_Uzaktan_Destek_Erisim_Proseduru.md;Prosedür;Müşteri Destek Müdürü;Yıllık;Yayında (v1.0);A.8.2 ve A.8.5
+PRC-003;Yedekleme ve geri yükleme prosedürü;10_Politika_Prosedur_Is_Akislari/PRC-003_Yedekleme_ve_Geri_Yukleme_Proseduru.md;Prosedür;Barındırma ve Operasyon Müdürü;Yıllık;Yayında (v1.0);A.8.13
+PRC-006;Personel giriş, görev değişikliği ve ayrılış prosedürü;10_Politika_Prosedur_Is_Akislari/PRC-006_Personel_Giris_Ayrilis_Proseduru.md;Prosedür;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.1);A.6.1-A.6.5
+WFL-001;Uzaktan destek erişim talebi iş akışı;10_Politika_Prosedur_Is_Akislari/WFL-001_Uzaktan_Destek_Erisim_Is_Akisi.md;İş akışı;Müşteri Destek Müdürü;Değişiklikte;Yayında (v1.0);A.8.2
+WFL-002;Ayrılış hesap kapatma iş akışı;10_Politika_Prosedur_Is_Akislari/WFL-002_Ayrilis_Hesap_Kapatma_Is_Akisi.md;İş akışı;İK ve İdari İşler Müdürü;Değişiklikte;Yayında (v1.1);A.5.18 ve A.6.5
+TPL-POL-001;Politika şablonu;10_Politika_Prosedur_Is_Akislari/01_Politika_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);7.5
+TPL-PRC-001;Prosedür şablonu;10_Politika_Prosedur_Is_Akislari/02_Prosedur_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);7.5 ve 8.1
+TPL-WFL-001;İş akışı şablonu;10_Politika_Prosedur_Is_Akislari/03_Is_Akisi_Sablonu.md;Şablon;BGYS Yöneticisi;Değişiklikte;Şablon (dersten);7.5 ve 8.1
+REG-DOC-001;Politika, prosedür ve iş akışı envanteri;10_Politika_Prosedur_Is_Akislari/04_Dokuman_Envanteri.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;7.5
+REG-021;Onay matrisi;10_Politika_Prosedur_Is_Akislari/05_Onay_Matrisi.csv;Kayıt;BGYS Yöneticisi;Yıllık;Yayında;7.5
