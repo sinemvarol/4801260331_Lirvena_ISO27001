@@ -1,0 +1,28 @@
+﻿Kayit_No;Kayit_Turu;Tarih;Ziyaretci_Turu;Kimlik_Goruldu;Giris;Cikis;Refakatci_Rolu;Refakatci_Imzasi;Kart_Iadesi;Uygun_mu;Aciklama
+ZYR-2611-02;Ziyaretçi;03.11.2026;Tedarikçi teknisyeni;Evet;09:40;11:15;BT Sistem Sorumlusu;Var;Evet;Evet;SENTETİK
+ZYR-2611-04;Ziyaretçi;04.11.2026;İş adayı;Evet;14:00;15:05;İK uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-05;Ziyaretçi;05.11.2026;Müşteri temsilcisi;Evet;10:30;12:45;Satış yöneticisi;Var;Evet;Evet;SENTETİK
+ZYR-2611-08;Ziyaretçi;06.11.2026;Kargo;Evet;11:10;11:20;Resepsiyon görevlisi;Var;Evet;Evet;SENTETİK
+ZYR-2611-10;Ziyaretçi;09.11.2026;İş adayı;Evet;10:00;11:10;İK uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-11;Ziyaretçi;10.11.2026;Müşteri temsilcisi;Evet;13:30;16:00;Müşteri Destek Müdürü;Var;Evet;Evet;SENTETİK
+ZYR-2611-13;Ziyaretçi;11.11.2026;Tedarikçi satış temsilcisi;Evet;15:00;15:50;BT Sistem Sorumlusu;Var;Evet;Evet;SENTETİK
+ZYR-2611-15;Ziyaretçi;12.11.2026;Dış eğitmen;Evet;08:45;17:30;BGYS Yöneticisi;Var;Evet;Evet;SENTETİK
+ZYR-2611-17;Ziyaretçi;13.11.2026;İş adayı;Evet;16:00;16:55;Geliştirme ekip lideri (adı yazılı);Yok;Evet;Kısmen;SENTETİK. İmza eksik. Kartlı giriş kaydı refakatçinin 15:58'de resepsiyona gelip 16:56'da ziyaretçiyle çıktığını gösteriyor. GZL-01
+ZYR-2611-19;Ziyaretçi;16.11.2026;Müşteri temsilcisi;Evet;09:30;12:00;Entegrasyon Ekip Lideri;Var;Evet;Evet;SENTETİK
+ZYR-2611-21;Ziyaretçi;17.11.2026;Tedarikçi teknisyeni (yazıcı bakımı);Evet;10:15;11:00;İdari işler uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-23;Ziyaretçi;18.11.2026;İş adayı;Evet;11:00;12:10;İK uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-25;Ziyaretçi;19.11.2026;Denetçi (mali);Evet;09:00;17:00;Finans uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-27;Ziyaretçi;19.11.2026;Kargo;Evet;14:40;14:45;Resepsiyon görevlisi;Var;Evet;Evet;SENTETİK
+ZYR-2611-30;Ziyaretçi;20.11.2026;Müşteri temsilcisi;Evet;10:00;13:30;Ürün Geliştirme Müdürü;Var;Evet;Evet;SENTETİK
+ZYR-2611-32;Ziyaretçi;23.11.2026;İş adayı;Evet;13:00;14:15;İK uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-34;Ziyaretçi;23.11.2026;Tedarikçi teknisyeni (klima bakımı);Evet;09:00;12:30;İdari işler uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-36;Ziyaretçi;24.11.2026;Müşteri temsilcisi;Evet;14:00;16:20;Satış yöneticisi;Var;Evet;Evet;SENTETİK
+ZYR-2611-38;Ziyaretçi;24.11.2026;İş adayı;Evet;16:30;17:20;İK uzmanı;Var;Evet;Evet;SENTETİK
+ZYR-2611-39;Ziyaretçi;24.11.2026;Kargo;Evet;17:05;17:10;Resepsiyon görevlisi;Var;Evet;Evet;SENTETİK
+KPA-2611-01;Kapı alarmı;06.11.2026;Uygulanmaz;Uygulanmaz;11:12;11:14;Resepsiyon görevlisi;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Kargo teslimi, 2 dakika
+KPA-2611-02;Kapı alarmı;17.11.2026;Uygulanmaz;Uygulanmaz;10:16;10:17;İdari işler uzmanı;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Yazıcı bakım malzemesi taşıma, 1 dakika
+KPA-2611-03;Kapı alarmı;23.11.2026;Uygulanmaz;Uygulanmaz;09:02;09:03;İdari işler uzmanı;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Klima bakım ekipmanı, 1 dakika
+DCZ-2611-01;Veri merkezi ziyareti;10.11.2026;Lirvena personeli (2 kişi);Evet (sağlayıcı);10:00;12:40;İş emri İE-2611-04;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Disk değişimi, eski disk imha tutanağına işlendi
+DCZ-2611-02;Veri merkezi ziyareti;18.11.2026;Lirvena personeli (2 kişi);Evet (sağlayıcı);14:00;15:10;İş emri İE-2611-09;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Ağ kablosu yenileme
+DCZ-2611-03;Veri merkezi ziyareti;24.11.2026;Lirvena personeli (2 kişi) ve PAM tedarikçisi teknisyeni (refakatli);Evet (sağlayıcı);09:30;13:00;İş emri İE-2611-12;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. PAM ikinci sunucu kurulumu
+ANH-2611;Anahtar kaydı;01-24.11.2026;Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;BT Sistem Sorumlusu, İK ve İdari İşler Müdürü;Uygulanmaz;Uygulanmaz;Evet;SENTETİK. Ağ dolabı anahtarı 2 kez teslim edildi (10.11 ve 18.11), ikisi de aynı gün iade edildi. 25.11.2026 denemesinde ağ dolabı ve İK arşiv dolabı kilitli bulundu
