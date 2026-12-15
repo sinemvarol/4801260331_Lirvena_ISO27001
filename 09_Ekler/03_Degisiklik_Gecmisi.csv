@@ -1,0 +1,20 @@
+﻿Kayit_ID;Dokuman_ID;Eski_Surum;Yeni_Surum;Tarih;Degisiklik_Ozeti;Talep_Eden;Hazirlayan;Onaylayan;Yayin_Kaniti
+DGS-001;DOC-002;0.1;1.0;15.09.2026;BGYS kapsamı ilk yayın;Genel Müdür;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-002;DOC-001;0.1;1.0;22.09.2026;Kuruluş profili ilk yayın;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-003;DOC-003;0.1;1.0;22.09.2026;İç ve dış hususlar ve iklim değerlendirmesi;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-004;POL-001;0.1;1.0;01.10.2026;Bilgi güvenliği politikası ilk yayın;Genel Müdür;Deniz Karaca;Selim Akdağ;Portal duyurusu ve okuma onayları
+DGS-005;PRC-005;0.1;1.0;01.10.2026;Doküman kontrol prosedürü KYS'den uyarlandı;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-006;MET-001;0.1;1.0;06.10.2026;Risk metodolojisi ilk yayın;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-007;REG-001, REG-002, REG-008;0.1;1.0;30.10.2026;Risk kaydı, SoA ve risk işleme planı onayı (RDG-001, REG-019);BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;REG-019 toplantı tutanağı
+DGS-008;DOC-002, DOC-003;1.0;1.1;30.10.2026;Risk, gereksinim ve SoA kimlikleri bağlandı, içerik değişmedi;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-009;POL-002, POL-003, POL-004, PRC-003, PRC-006, WFL-002;0.1;1.0;01.11.2026;Konuya özgü politikalar ve prosedürler ilk yayın;BGYS Yöneticisi;Konu sahipleri;Selim Akdağ;Portal duyurusu
+DGS-010;OPS-001, PRC-004, DOC-006;0.1;1.0;05.11.2026;Operasyonel kontrol, olay müdahale ve kaynak-yetkinlik belgeleri;BGYS Yöneticisi;Ece Tunalı, Deniz Karaca, Zeynep Koral;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-011;PRC-001;0.1;1.0;15.11.2026;Güvenli geliştirme ve değişiklik prosedürü;Ürün Geliştirme Müdürü;Burak Ertürk;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-012;PRC-002, WFL-001, PRC-005, PLN-001;Çeşitli;1.0, 1.0, 1.1, 2.0;25.11.2026;Uzaktan destek prosedürü (DEG-001 pilotu öncesi), doküman kontrolünde saklama süreleri, iş sürekliliği planına iklim ve fidye yazılımı dersleri;BGYS Yöneticisi;Murat Yener, Deniz Karaca, Ece Tunalı;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-013;REG-002;1.0;1.1;30.11.2026;SoA uygulama durumları 30.11.2026 itibarıyla güncellendi;BGYS Yöneticisi;Deniz Karaca;Selim Akdağ;RDG-002
+DGS-014;WFL-002, PRC-006;1.0;1.1;07.12.2026;Ayrılış ve görev değişikliği bildirimleri talep sistemi görevlerine taşındı (DUF-001);BT Sistem Sorumlusu;Zeynep Koral, Kaan Öztürk;Selim Akdağ;DUF-001 kaydı
+DGS-015;AUD-001;0.1;1.0;08.12.2026;İç tetkik raporu (TET-001);Genel Müdür;Hakan Uysal;Selim Akdağ;Tetkik kapanış toplantısı
+DGS-016;OPS-001;1.0;1.1;10.12.2026;Devreye alma sonrası doğrulama kriteri (DUF-002, YGG-003);BGYS Yöneticisi;Ece Tunalı;Selim Akdağ;DUF-002 kaydı
+DGS-017;DOC-006;1.0;1.1;10.12.2026;Yetkinlik matrisi Kasım eğitim sonuçlarıyla güncellendi;İK ve İdari İşler Müdürü;Zeynep Koral;Selim Akdağ;Belge deposu sürüm etiketi
+DGS-018;MGT-001;Yok;1.0;14.12.2026;İlk yönetimin gözden geçirmesi tutanağı;Genel Müdür;Deniz Karaca;Selim Akdağ;Toplantı tutanağı
+DGS-019;AUD-001;1.0;1.1;15.12.2026;DUF-002 etkinlik doğrulaması ve BUL-001 kapanışı eklendi;Kalite Yönetim Sorumlusu;Hakan Uysal;Selim Akdağ;Belge deposu sürüm etiketi
