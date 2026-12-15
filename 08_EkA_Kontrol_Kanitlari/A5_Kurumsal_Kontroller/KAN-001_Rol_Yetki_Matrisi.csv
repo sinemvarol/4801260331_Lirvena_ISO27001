@@ -1,0 +1,17 @@
+﻿Rol;Dizin_Grubu;VPN;PAM_Musteri_Sunuculari;Kod_Deposu;Derleme_Hatti;Barindirma_Yonetim;Uretim_Veri_Tabani;Talep_Sistemi;IK_Klasoru;Aciklama
+Yazılım geliştirici;GRP-GELISTIRME;Evet (MFA);Yok;Yazma (birleştirme yalnız onayla);Okuma;Yok;Yok;Okuma ve yorum;Yok;SENTETİK. Sürüm 1.0 01.11.2026
+Kalite ve test uzmanı;GRP-TEST;Evet (MFA);Yok;Okuma;Okuma;Yok;Yok (yalnız maskeli test veri tabanları);Yazma;Yok;SENTETİK
+Entegrasyon uzmanı;GRP-ENTEGRASYON;Evet (MFA);Yok;Yazma (birleştirme yalnız onayla);Okuma;Yok;Yok;Yazma;Yok;SENTETİK
+Destek uzmanı (uzaktan);GRP-DESTEK;Evet (MFA);Talep bazında, müşteri onaylı, en çok 8 saat;Yok;Yok;Yok;Yok;Yazma;Yok;SENTETİK. Erişim PRC-002 ile
+Saha destek uzmanı;GRP-SAHA;Evet (MFA);Talep bazında, müşteri onaylı, en çok 8 saat;Yok;Yok;Yok;Yok;Yazma;Yok;SENTETİK
+Barındırma ve operasyon uzmanı;GRP-BARINDIRMA;Evet (MFA);Yok;Okuma;Okuma;Yönetici (ayrı yönetici hesabıyla);Yönetici (ayrı hesap, Ocak 2027'den itibaren PAM üzerinden);Yazma;Yok;SENTETİK
+BT sistem uzmanı;GRP-BT;Evet (MFA);PAM yöneticisi;Yok;Yok;Yok;Yok;Yazma;Yok;SENTETİK. Dizin yöneticisi ayrı hesapla
+Bilgi güvenliği;GRP-BG;Evet (MFA);Oturum kayıtlarını okuma;Okuma;Okuma;Okuma (izleme);Yok;Yazma;Yok;SENTETİK
+Satış ve proje yöneticisi;GRP-SATIS;Evet (MFA);Yok;Yok;Yok;Yok;Yok;Okuma;Yok;SENTETİK
+İK ve bordro;GRP-IK;Evet (MFA);Yok;Yok;Yok;Yok;Yok;Okuma;Yazma (3 kişi);SENTETİK. RIP-019
+Finans;GRP-FINANS;Evet (MFA);Yok;Yok;Yok;Yok;Yok;Okuma;Yok;SENTETİK
+Hukuk ve KVKK;GRP-HUKUK;Evet (MFA);Yok;Yok;Yok;Yok;Yok;Okuma;Yok;SENTETİK
+Yönetim (Genel Müdür ve birim müdürleri);GRP-YONETIM;Evet (MFA);Yok;Okuma (Ürün Geliştirme Müdürü yazma);Yok;Yok;Yok;Okuma;Yok;SENTETİK. Birim müdürleri ayrıca kendi birim grubundadır
+İSTİSNA-01;ENT-03 kullanıcısı;Uygulanmaz;Uygulanmaz;Faturalama deposu yazma (matris dışı);Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;SENTETİK. Onay Burak Ertürk 02.11.2026, bitiş 31.12.2026, gerekçe MEDULA değişikliği desteği
+İSTİSNA-02;TST-02 kullanıcısı;Uygulanmaz;Uygulanmaz;Uygulanmaz;Derleme hattı tetikleme (matris dışı);Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;SENTETİK. Onay Burak Ertürk 20.10.2026, bitiş 15.01.2027, gerekçe test otomasyonu geçişi
+İSTİSNA-03;BOP-02 kullanıcısı;Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;Uygulanmaz;Talep sistemi yönetici (matris dışı);Uygulanmaz;SENTETİK. Onay Murat Yener 03.11.2026, bitiş 31.01.2027, gerekçe ek saklama kuralı yapılandırması (RIP-005)
