@@ -1,0 +1,18 @@
+﻿Egitim_ID;Birim;Hedef_Kisi;Katilan;Sinav_Gecen;Ortalama_Puan;Tarih;Eksik_ve_Takip;Aciklama
+EGT-001;Yazılım geliştirme;34;34;34;83;10-13.11.2026;1 kişi telafi oturumunda tamamladı (09.12.2026);SENTETİK
+EGT-001;Entegrasyon;6;6;6;88;10-13.11.2026;Yok;SENTETİK
+EGT-001;Kalite ve test;8;8;8;86;10-13.11.2026;Yok;SENTETİK
+EGT-001;Müşteri destek;18;18;18;85;10-13.11.2026;2 kişi telafi oturumunda tamamladı (09.12.2026);SENTETİK
+EGT-001;Barındırma ve operasyon;6;6;6;87;10-13.11.2026;Yok;SENTETİK
+EGT-001;BT;2;2;2;90;10-13.11.2026;Yok;SENTETİK
+EGT-001;Bilgi güvenliği;2;2;2;Uygulanmaz (eğitmen ve test eden);10-13.11.2026;Bilgi Güvenliği Uzmanı sınava girdi (95), BGYS Yöneticisi eğitmen;SENTETİK
+EGT-001;Satış ve proje yönetimi;7;7;7;79;10-13.11.2026;1 kişi telafi oturumunda tamamladı (09.12.2026);SENTETİK. İlk denemede 70 altında kalan 2 kişi bu birimde
+EGT-001;İK, idari işler, finans ve hukuk;6;6;6;84;10-13.11.2026;Yok;SENTETİK. İlk denemede 70 altında kalan 1 kişi bu birimde
+EGT-001;Genel Müdür;1;1;1;92;11.11.2026;Yok;SENTETİK
+EGT-001;TOPLAM;90;90;90;84;10.11-09.12.2026;Tamamlandı (%100);SENTETİK. 86 kişi Kasım oturumlarında, 4 kişi telafide
+EGT-002;Müşteri destek;18;18;18;88;17.11.2026;Yok;SENTETİK. Vaka çalışması + 5 soruluk sınav
+EGT-003;Yazılım geliştirme ve kalite-test;42;40;40;79;24.11.2026;2 kişi yıllık izinde, telafi 15.01.2027;SENTETİK
+EGT-004;Simülasyonda tıklayanlar (çeşitli birimler);20;20;20;Uygulanmaz (modül sonu testi geçti/kaldı);20-30.11.2026;Yok;SENTETİK. Bkz. KAN-010
+EGT-005;Müşteri destek ve BT;20;20;20;Uygulanmaz (uygulamalı);25.11.2026;Yok;SENTETİK. Herkes test ortamında PAM oturumu açtı
+EGT-006;Kalite Yönetim Sorumlusu (iç tetkikçi);1;1;1;Sertifika;26-27.10.2026;Yok;SENTETİK. Dış eğitim kurumu sertifikası İK dosyasında
+GRS-2612;Müşteri destek (görüşme, A.6.3 testi adım 5);5;5;5;Uygulanmaz;10.12.2026;Yok;SENTETİK. 5 çalışan olay bildirim kanalını ve maskeleme kuralını doğru anlattı. Görüşmeyi Selin Aydın yaptı

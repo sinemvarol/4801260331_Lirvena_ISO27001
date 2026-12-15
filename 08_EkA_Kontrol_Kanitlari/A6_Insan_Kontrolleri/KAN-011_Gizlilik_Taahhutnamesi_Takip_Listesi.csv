@@ -1,0 +1,26 @@
+﻿Calisan_Kodu;Birim;Ornekleme_Nedeni;Imza_Tarihi;Taahhutname_Surumu;Yenileme_Tarihi;Hesap_Acilis_Tarihi;Arsiv_Asli_Kontrol;Uygun_mu;Aciklama
+DST-01;Müşteri destek;Destek ekibi (tamamı);12.11.2026;2026;12.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-02;Müşteri destek;Destek ekibi (tamamı);12.11.2026;2026;12.11.2028;Uygulanmaz;Evet (uyumlu);Evet;SENTETİK. Kasım 2026 yenileme
+DST-03;Müşteri destek;Destek ekibi (tamamı);12.11.2026;2026;12.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-04;Müşteri destek;Destek ekibi (tamamı);13.11.2026;2026;13.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-05;Müşteri destek;Destek ekibi (tamamı);13.11.2026;2026;13.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-06;Müşteri destek;Destek ekibi (tamamı);13.11.2026;2026;13.11.2028;Uygulanmaz;Evet (uyumlu);Evet;SENTETİK. Kasım 2026 yenileme
+DST-07;Müşteri destek;Destek ekibi (tamamı);16.11.2026;2026;16.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-08;Müşteri destek;Destek ekibi (tamamı);16.11.2026;2026;16.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-09;Müşteri destek;Destek ekibi (tamamı);16.11.2026;2026;16.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-10;Müşteri destek;Destek ekibi (tamamı);17.11.2026;2026;17.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-11;Müşteri destek;Destek ekibi (tamamı);17.11.2026;2026;17.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-12;Müşteri destek;Destek ekibi (tamamı);17.11.2026;2026;17.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-13;Müşteri destek;Destek ekibi (tamamı);18.11.2026;2026;18.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-14;Müşteri destek;Destek ekibi (tamamı);18.11.2026;2026;18.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Kasım 2026 yenileme
+DST-15;Müşteri destek;Destek ekibi (tamamı);02.03.2026;2026;02.03.2028;02.03.2026;Hayır;Evet;SENTETİK. 2026 sürümüyle işe giriş
+DST-16;Müşteri destek;Destek ekibi (tamamı);15.06.2026;2026;15.06.2028;15.06.2026;Evet (uyumlu);Evet;SENTETİK. 2026 sürümüyle işe giriş
+DST-17;Müşteri destek;Destek ekibi (tamamı) ve son 3 ayda işe giren;07.09.2026;2026;07.09.2028;07.09.2026;Hayır;Evet;SENTETİK. İmza 09:15, hesap açılış 11:40
+DST-18;Müşteri destek;Destek ekibi (tamamı);01.07.2026;2026;01.07.2028;01.07.2026;Hayır;Evet;SENTETİK. 2026 sürümüyle işe giriş
+GLS-12;Yazılım geliştirme;Rastgele;15.01.2025;2024;15.01.2027;Uygulanmaz;Evet (uyumlu);Evet;SENTETİK. Yenileme Ocak 2027'de, İK takibinde
+GLS-31;Yazılım geliştirme;Rastgele;04.04.2025;2024;04.04.2027;Uygulanmaz;Hayır;Evet;SENTETİK
+BOP-04;Barındırma ve operasyon;Rastgele;20.11.2026;2026;20.11.2028;Uygulanmaz;Hayır;Evet;SENTETİK. Barındırma ekibi de 2026 sürümünü yeniledi
+SAT-05;Satış ve proje yönetimi;Rastgele;10.09.2025;2024;10.09.2027;Uygulanmaz;Evet (uyumlu);Evet;SENTETİK
+FIN-02;Finans;Rastgele;22.05.2025;2024;22.05.2027;Uygulanmaz;Hayır;Evet;SENTETİK
+TST-08;Kalite ve test;Son 3 ayda işe giren;19.10.2026;2026;19.10.2028;19.10.2026;Hayır;Evet;SENTETİK. İmza 09:05, hesap açılış 10:30
+ENT-06;Entegrasyon;Rastgele;30.08.2025;2024;30.08.2027;Uygulanmaz;Hayır;Evet;SENTETİK
