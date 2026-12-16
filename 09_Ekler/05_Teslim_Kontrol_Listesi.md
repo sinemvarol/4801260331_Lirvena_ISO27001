@@ -28,6 +28,7 @@
 - [x] Yönetimin gözden geçirmesi tüm gerekli girdileri ve kararları içeriyor. (MGT-001, YGG-001..YGG-008)
 - [x] En az 2 düzeltici faaliyet kök neden ve etkinlik kontrolüyle tamamlanmış. (DUF-001 ilk doğrulamada etkili, nihai doğrulama Mart 2027. DUF-002 etkili, kapatıldı)
 - [x] En az 1 olay senaryosu ve 1 eğitim kaydı var. (OLY-001, OLY-002; EGT-001..EGT-006)
+- [x] Bir PUKÖ turu tamamlandı ve dış denetime hazırlık değerlendirildi. (DOC-013: Eylül–Aralık 2026 turu, 1. aşama Nisan 2027, 2. aşama Temmuz 2027, 9 açık kalem)
 
 ## Teslim hijyeni
 
