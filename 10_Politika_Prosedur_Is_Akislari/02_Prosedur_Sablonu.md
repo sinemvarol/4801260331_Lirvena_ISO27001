@@ -1,13 +1,26 @@
 # Prosedür Başlığı
 
-**Doküman kodu:** [PRC-XXX]  
-**Yönetim sistemi:** [BGYS / KYS-QMS / Entegre]  
-**Sürüm:** [0.1]  
+> **Boş form şablonu (LRV-TPL-PRC-001, sürüm 1.0).** Bu dosya, Lirvena'nın prosedürler için kullandığı boş formdur. Ders taslak paketindeki şablondan uyarlanmıştır. Köşeli parantezli alanlar yeni bir belge hazırlanırken o belgenin kopyasında doldurulur, bu dosyanın kendisi doldurulmaz.
+>
+> | Şablon bilgisi | Değer |
+> |---|---|
+> | Şablon kodu | LRV-TPL-PRC-001 |
+> | Sahip | BGYS Yöneticisi (Deniz Karaca) |
+> | Onaylayan | Genel Müdür (Selim Akdağ) |
+> | Yayın tarihi | 16.12.2026 |
+> | Doküman kontrolü | LRV-PRC-005 |
+>
+> **Doldurulmuş örnekler:** [PRC-001](PRC-001_Guvenli_Gelistirme_ve_Degisiklik_Proseduru.md), [PRC-002](PRC-002_Uzaktan_Destek_Erisim_Proseduru.md), [PRC-003](PRC-003_Yedekleme_ve_Geri_Yukleme_Proseduru.md), [PRC-004](../05_Isletim/03_Olay_Mudahale_Proseduru.md), [PRC-005](../04_Destek/04_Dokumante_Edilmis_Bilgi_Proseduru.md), [PRC-006](PRC-006_Personel_Giris_Ayrilis_Proseduru.md).
+
+
+**Doküman kodu:** LRV-PRC-[NNN]  
+**Yönetim sistemi:** BGYS  
+**Sürüm:** 0.1 (ilk taslak)  
 **Süreç sahibi:** [Rol]  
 **Onaylayan:** [Rol]  
 **Yayın tarihi:** [GG.AA.YYYY]  
 **Gözden geçirme tarihi:** [GG.AA.YYYY]  
-**Üst politika:** [POL-XXX]  
+**Üst politika:** LRV-POL-[NNN]  
 **İlgili standart maddeleri:** [ ]
 
 ## Amaç ve kapsam
