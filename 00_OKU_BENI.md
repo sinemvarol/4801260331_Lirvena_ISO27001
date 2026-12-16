@@ -112,13 +112,20 @@ Teslim sürümünde sonuç: **0 hata, 0 uyarı.**
 
 | Rol | Üstlenen | Çalışmadaki karşılığı |
 |---|---|---|
-| Proje sorumlusu | 4801260331 | Takvim, sürüm ve teslim bütünlüğü (09_Ekler/03, 05) |
-| BGYS yöneticisi | 4801260331 | Madde eşleştirmesi, politika ve doküman kontrolü |
-| Risk analisti | 4801260331 | Varlık, metodoloji, risk kaydı ve işleme planı |
-| Kontrol ve kanıt sorumlusu | 4801260331 | SoA, 12 kontrol testi, kanıt indeksi |
-| İç tetkikçi | 4801260331 | Tetkik raporu, risk ve kontrol belgelerinden ayrı bir gözden geçirme turunda yazıldı. Senaryodaki tetkikçi BGYS'de görevi olmayan Kalite Yönetim Sorumlusudur, çıkar çatışması olan konular dış tetkikçiye verilmiştir (AUD-001) |
+| Proje sorumlusu | Sinem Varol (4801260331) | Takvim, sürüm ve teslim bütünlüğü (09_Ekler/03, 05) |
+| BGYS yöneticisi | Sinem Varol (4801260331) | Madde eşleştirmesi, politika ve doküman kontrolü |
+| Risk analisti | Sinem Varol (4801260331) | Varlık, metodoloji, risk kaydı ve işleme planı |
+| Kontrol ve kanıt sorumlusu | Sinem Varol (4801260331) | SoA, 12 kontrol testi, kanıt indeksi |
+| İç tetkikçi | Sinem Varol (4801260331) | Tetkik raporu, risk ve kontrol belgelerinden ayrı bir gözden geçirme turunda yazıldı. Senaryodaki tetkikçi BGYS'de görevi olmayan Kalite Yönetim Sorumlusudur, çıkar çatışması olan konular dış tetkikçiye verilmiştir (AUD-001) |
 
-Teslimden önce tüm belgeler TOOL-001 ile ve teslim kontrol listesiyle (09_Ekler/05) gözden geçirilmiştir.
+**Teslim sorumlusu ve gözden geçiren**
+
+| Görev | Kişi | Nasıl yapıldı |
+|---|---|---|
+| Teslimin sorumlusu | Sinem Varol (4801260331) | Dosya ağacı, sürümler, doküman envanteri ve GitHub teslimi |
+| Gözden geçiren | Sinem Varol (4801260331) | Belgeler yazıldıktan sonra ayrı bir gözden geçirme turunda: TOOL-001 kontrolü (0 hata, 0 uyarı), teslim kontrol listesi (09_Ekler/05) ve ödev gereklilikleriyle madde madde karşılaştırma, 16.12.2026 |
+
+Çalışma bireysel olduğu için iki görevi aynı öğrenci üstlenmiştir. Gözden geçirmenin bağımsızlığı, yazım ve kontrolün ayrı turlarda yapılması ve otomatik kontrol aracıyla desteklenmiştir.
 
 ## Kaynaklar
 

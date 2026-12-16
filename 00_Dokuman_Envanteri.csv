@@ -31,9 +31,9 @@ AUD-001;İç tetkik planı ve raporu;06_Performans_Degerlendirme/03_Ic_Tetkik_Pl
 MGT-001;Yönetimin gözden geçirmesi;06_Performans_Degerlendirme/04_Yonetimin_Gozden_Gecirmesi.md;Kayıt;Genel Müdür;Yıllık;Yayında (v1.0);9.3
 REG-017;Uygunsuzluk ve düzeltici faaliyet kaydı;07_Iyilestirme/01_Uygunsuzluk_ve_Duzeltici_Faaliyet.csv;Kayıt;BGYS Yöneticisi;Her kayıtta;Yayında;10.2
 REG-018;Sürekli iyileştirme kaydı;07_Iyilestirme/02_Surekli_Iyilestirme_Kaydi.csv;Kayıt;BGYS Yöneticisi;Üç aylık;Yayında;10.1
-DOC-007;Ek A kontrol uygulama ve kanıt rehberi;08_EkA_Kontrol_Kanitlari/00_Kontrol_Uygulama_Rehberi.md;Rehber;BGYS Yöneticisi;Yıllık;Şablon (dersten);Ek A
+DOC-007;Ek A kontrol uygulama ve kanıt rehberi;08_EkA_Kontrol_Kanitlari/00_Kontrol_Uygulama_Rehberi.md;Rehber;BGYS Yöneticisi;Yıllık;Şablon (dersten, Lirvena'ya uyarlandı, v1.0 16.12.2026);Ek A
 REG-003;Kanıt indeksi;08_EkA_Kontrol_Kanitlari/01_Kanit_Indeksi.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;Ek A ve 9.1
-TPL-TST-001;Kontrol test formu şablonu;08_EkA_Kontrol_Kanitlari/02_Kontrol_Test_Formu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);Ek A ve 9.1
+TPL-TST-001;Kontrol test formu şablonu;08_EkA_Kontrol_Kanitlari/02_Kontrol_Test_Formu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten, Lirvena'ya uyarlandı, v1.0 16.12.2026);Ek A ve 9.1
 DOC-011;Ayrıntılı kontrol uygulamaları ve test sonuçları özeti;08_EkA_Kontrol_Kanitlari/03_Ayrintili_Kontrol_Ozeti.md;Belge;BGYS Yöneticisi;Her test turunda;Yayında (v1.0);Ek A ve 9.1
 DOC-012;Diğer kanıt özetleri (KAN-004, 018-022, 024-030, 033);08_EkA_Kontrol_Kanitlari/99_Diger_Kanit_Ozetleri.md;Kanıt (sentetik);BGYS Yöneticisi;Aylık;Yayında;Ek A
 KUA-01;A.5.15 uygulama açıklaması;08_EkA_Kontrol_Kanitlari/A5_Kurumsal_Kontroller/A.5.15_Uygulama_Aciklamasi.md;Kontrol uygulama açıklaması;BT Sistem Sorumlusu;Yıllık;Yayında (v1.0);A.5.15
@@ -94,8 +94,8 @@ PRC-003;Yedekleme ve geri yükleme prosedürü;10_Politika_Prosedur_Is_Akislari/
 PRC-006;Personel giriş, görev değişikliği ve ayrılış prosedürü;10_Politika_Prosedur_Is_Akislari/PRC-006_Personel_Giris_Ayrilis_Proseduru.md;Prosedür;İK ve İdari İşler Müdürü;Yıllık;Yayında (v1.1);A.6.1-A.6.5
 WFL-001;Uzaktan destek erişim talebi iş akışı;10_Politika_Prosedur_Is_Akislari/WFL-001_Uzaktan_Destek_Erisim_Is_Akisi.md;İş akışı;Müşteri Destek Müdürü;Değişiklikte;Yayında (v1.0);A.8.2
 WFL-002;Ayrılış hesap kapatma iş akışı;10_Politika_Prosedur_Is_Akislari/WFL-002_Ayrilis_Hesap_Kapatma_Is_Akisi.md;İş akışı;İK ve İdari İşler Müdürü;Değişiklikte;Yayında (v1.1);A.5.18 ve A.6.5
-TPL-POL-001;Politika şablonu;10_Politika_Prosedur_Is_Akislari/01_Politika_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);7.5
-TPL-PRC-001;Prosedür şablonu;10_Politika_Prosedur_Is_Akislari/02_Prosedur_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten);7.5 ve 8.1
-TPL-WFL-001;İş akışı şablonu;10_Politika_Prosedur_Is_Akislari/03_Is_Akisi_Sablonu.md;Şablon;BGYS Yöneticisi;Değişiklikte;Şablon (dersten);7.5 ve 8.1
+TPL-POL-001;Politika şablonu;10_Politika_Prosedur_Is_Akislari/01_Politika_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten, Lirvena'ya uyarlandı, v1.0 16.12.2026);7.5
+TPL-PRC-001;Prosedür şablonu;10_Politika_Prosedur_Is_Akislari/02_Prosedur_Sablonu.md;Şablon;BGYS Yöneticisi;Yıllık;Şablon (dersten, Lirvena'ya uyarlandı, v1.0 16.12.2026);7.5 ve 8.1
+TPL-WFL-001;İş akışı şablonu;10_Politika_Prosedur_Is_Akislari/03_Is_Akisi_Sablonu.md;Şablon;BGYS Yöneticisi;Değişiklikte;Şablon (dersten, Lirvena'ya uyarlandı, v1.0 16.12.2026);7.5 ve 8.1
 REG-DOC-001;Politika, prosedür ve iş akışı envanteri;10_Politika_Prosedur_Is_Akislari/04_Dokuman_Envanteri.csv;Kayıt;BGYS Yöneticisi;Aylık;Yayında;7.5
 REG-021;Onay matrisi;10_Politika_Prosedur_Is_Akislari/05_Onay_Matrisi.csv;Kayıt;BGYS Yöneticisi;Yıllık;Yayında;7.5
