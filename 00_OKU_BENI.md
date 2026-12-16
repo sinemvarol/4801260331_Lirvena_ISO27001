@@ -22,7 +22,8 @@
 | Müşteriler | 26 özel hastane ve poliklinik: 17'sinde ürün hastanenin kendi sunucularında çalışır, 9'una İstanbul'daki bir veri merkezinden bulut hizmeti verilir |
 | KVKK rolü | Hasta verileri için veri işleyen |
 | Bağlı mevzuat | KVKK, Kişisel Sağlık Verileri Hakkında Yönetmelik, Sağlık Bilgi Yönetim Sistemleri Hakkında Yönetmelik, 7545 sayılı Siber Güvenlik Kanunu |
-| Zaman çizelgesi | Eylül 2026'da başlayan BGYS projesi, Aralık 2026'daki ilk iç tetkik ve yönetimin gözden geçirmesiyle bir PUKÖ döngüsünü tamamlar |
+| Zaman çizelgesi | Eylül 2026'da başlayan BGYS, Aralık 2026'daki ilk iç tetkik ve yönetimin gözden geçirmesiyle bir PUKÖ turunu tamamladı |
+| Şu anki durum | İç tetkikten geçmiş, dış (belgelendirme) denetimine hazırlanan kuruluş. Hedef: 1. aşama Nisan 2027, 2. aşama Temmuz 2027 (09_Ekler/07) |
 
 ## Sayılarla proje
 
@@ -39,6 +40,7 @@
 | Olay / eğitim kaydı | 2 / 6 | 05_Isletim/04, 04_Destek/02 |
 | İç tetkik | 1 tamamlandı (1 minör uygunsuzluk, 1 gözlem, 1 fırsat) | 06_Performans_Degerlendirme/03 |
 | Yönetimin gözden geçirmesi | 1 (8 karar) | 06_Performans_Degerlendirme/04 |
+| Belgelendirme hazırlığı | 1. aşamaya koşullu hazır, 9 açık kalem | 09_Ekler/07 |
 | Düzeltici faaliyet / iyileştirme | 2 / 8 | 07_Iyilestirme |
 
 ## İzlenebilirlik zinciri
@@ -68,7 +70,7 @@ OLY-002 hasta verili ekran görüntüsü → RSK-005 (4x4=16) → RIP-005 → A.
 | `06_Performans_Degerlendirme` | KPI'lar, iç tetkik programı ve raporu, yönetimin gözden geçirmesi | 9 |
 | `07_Iyilestirme` | Uygunsuzluk ve düzeltici faaliyetler, sürekli iyileştirme | 10 |
 | `08_EkA_Kontrol_Kanitlari` | Kanıt indeksi, 12 kontrolün uygulama açıklaması ve testi, sentetik kanıtlar | Ek A, 9.1 |
-| `09_Ekler` | Terimler, toplantı tutanağı, değişiklik geçmişi, kaynakça, teslim kontrol listesi, tutarlılık aracı | |
+| `09_Ekler` | Terimler, toplantı tutanağı, değişiklik geçmişi, kaynakça, teslim kontrol listesi, tutarlılık aracı, belgelendirme hazırlık değerlendirmesi | 9.2, 9.3 |
 | `10_Politika_Prosedur_Is_Akislari` | Konuya özgü politikalar, prosedürler, iş akışları, onay matrisi | 5.2, 7.5, 8.1 |
 
 ## Okuma sırası önerisi
@@ -78,6 +80,7 @@ OLY-002 hasta verili ekran görüntüsü → RSK-005 (4x4=16) → RIP-005 → A.
 3. `08_EkA_Kontrol_Kanitlari/03_Ayrintili_Kontrol_Ozeti.md` ve `A8_Teknolojik_Kontroller/A.8.2_Test_Formu.md`
 4. `06_Performans_Degerlendirme/03_Ic_Tetkik_Plani_ve_Raporu.md` ve `04_Yonetimin_Gozden_Gecirmesi.md`
 5. `07_Iyilestirme/01_Uygunsuzluk_ve_Duzeltici_Faaliyet.csv`
+6. `09_Ekler/07_Belgelendirme_Hazirlik_Degerlendirmesi.md`: tamamlanan PUKÖ turu ve dış denetime hazırlık
 
 ## Tutarlılık kontrolü
 
